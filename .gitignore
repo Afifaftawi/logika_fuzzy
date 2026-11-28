@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+.venv_*/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment dan file rahasia
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+.localized
+
+# Editor
+.idea/
+
+# Log
+*.log

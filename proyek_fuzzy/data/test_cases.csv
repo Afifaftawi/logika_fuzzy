@@ -1,0 +1,37 @@
+id,nama_pelamar,nilai_rapor,nilai_tes_tulis,nilai_akhir_acuan,keputusan_acuan,skenario
+1,Pelamar 01,22,18,20.0,TIDAK DITERIMA,rendah_rendah
+2,Pelamar 02,38,44,41.0,TIDAK DITERIMA,rendah_rendah
+3,Pelamar 03,46,35,40.5,TIDAK DITERIMA,rendah_rendah
+4,Pelamar 04,30,60,45.0,TIDAK DITERIMA,rendah_sedang
+5,Pelamar 05,42,68,55.0,TIDAK DITERIMA,rendah_sedang
+6,Pelamar 06,48,55,51.5,TIDAK DITERIMA,rendah_sedang
+7,Pelamar 07,35,90,62.5,DITERIMA,rendah_tinggi
+8,Pelamar 08,45,80,62.5,DITERIMA,rendah_tinggi
+9,Pelamar 09,28,95,61.5,DITERIMA,rendah_tinggi
+10,Pelamar 10,60,25,42.5,TIDAK DITERIMA,sedang_rendah
+11,Pelamar 11,70,42,56.0,TIDAK DITERIMA,sedang_rendah
+12,Pelamar 12,55,48,51.5,TIDAK DITERIMA,sedang_rendah
+13,Pelamar 13,58,62,60.0,DITERIMA,sedang_sedang
+14,Pelamar 14,65,70,67.5,DITERIMA,sedang_sedang
+15,Pelamar 15,72,57,64.5,DITERIMA,sedang_sedang
+16,Pelamar 16,62,85,73.5,DITERIMA,sedang_tinggi
+17,Pelamar 17,70,92,81.0,DITERIMA,sedang_tinggi
+18,Pelamar 18,74,78,76.0,DITERIMA,sedang_tinggi
+19,Pelamar 19,90,30,60.0,DITERIMA,tinggi_rendah
+20,Pelamar 20,82,45,63.5,DITERIMA,tinggi_rendah
+21,Pelamar 21,95,20,57.5,TIDAK DITERIMA,tinggi_rendah
+22,Pelamar 22,85,60,72.5,DITERIMA,tinggi_sedang
+23,Pelamar 23,78,68,73.0,DITERIMA,tinggi_sedang
+24,Pelamar 24,92,72,82.0,DITERIMA,tinggi_sedang
+25,Pelamar 25,80,82,81.0,DITERIMA,tinggi_tinggi
+26,Pelamar 26,88,90,89.0,DITERIMA,tinggi_tinggi
+27,Pelamar 27,96,94,95.0,DITERIMA,tinggi_tinggi
+28,Pelamar 28,0,0,0.0,TIDAK DITERIMA,ekstrem
+29,Pelamar 29,100,100,100.0,DITERIMA,ekstrem
+30,Pelamar 30,0,100,50.0,TIDAK DITERIMA,ekstrem
+31,Pelamar 31,100,0,50.0,TIDAK DITERIMA,ekstrem
+32,Pelamar 32,60,60,60.0,DITERIMA,batas_ambang
+33,Pelamar 33,75,45,60.0,DITERIMA,batas_ambang
+34,Pelamar 34,58,61,59.5,TIDAK DITERIMA,batas_ambang
+35,Pelamar 35,62,59,60.5,DITERIMA,batas_ambang
+36,Pelamar 36,50,50,50.0,TIDAK DITERIMA,titik_tengahx
